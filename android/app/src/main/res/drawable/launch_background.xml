@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Archivo de configuración para la pantalla de splash nativa de Android -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Elemento de fondo con imagen de gradiente -->
+    <item>
+        <!-- Imagen de fondo que se estira para llenar toda la pantalla -->
+        <bitmap android:gravity="center" android:src="@drawable/background"/>
+    </item>
+</layer-list>
